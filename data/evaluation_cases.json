@@ -1,0 +1,80 @@
+[
+  {
+    "case_id": "normal_exam",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-1", "description": "Prepare for my Python examination in seven days.",
+      "subjects": ["Python Programming"], "topics": ["Python fundamentals", "Functions and modules", "Object-oriented programming"],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-09", "available_hours_per_day": 2,
+      "excluded_days": [], "preferred_session_length_minutes": 60, "user_priority": "High", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "multiple_subjects",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-2", "description": "Create a weekly study plan for three university subjects.",
+      "subjects": ["Python Programming", "Database Systems", "Software Engineering"], "topics": [],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-09", "available_hours_per_day": 2.5,
+      "excluded_days": [], "preferred_session_length_minutes": 50, "user_priority": "Medium", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "short_heavy",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-3", "description": "Study database topics before a short deadline.",
+      "subjects": ["Database Systems"], "topics": ["Relational model", "SQL queries", "Normalization", "Transactions"],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-05", "available_hours_per_day": 1.5,
+      "excluded_days": [], "preferred_session_length_minutes": 45, "user_priority": "High", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "impossible",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-4", "description": "Prepare all courses for examinations tomorrow.",
+      "subjects": ["Python Programming", "Database Systems", "Software Engineering"], "topics": [],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-04", "available_hours_per_day": 0.5,
+      "excluded_days": [], "preferred_session_length_minutes": 30, "user_priority": "High", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "excluded_day",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-5", "description": "Review Python while keeping Wednesday free.",
+      "subjects": ["Python Programming"], "topics": ["Functions and modules", "Exceptions and testing"],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-07", "available_hours_per_day": 2,
+      "excluded_days": ["2026-08-05"], "preferred_session_length_minutes": 60, "user_priority": "Medium", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "high_priority",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-6", "description": "Prioritize SQL preparation this week.",
+      "subjects": ["Database Systems"], "topics": ["SQL queries", "Normalization"],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-09", "available_hours_per_day": 1,
+      "excluded_days": [], "preferred_session_length_minutes": 45, "user_priority": "High", "additional_constraints": []
+    }
+  },
+  {
+    "case_id": "missing_optional",
+    "expect_valid": true,
+    "goal": {
+      "goal_id": "eval-7", "description": "Study software engineering fundamentals.",
+      "subjects": ["Software Engineering"], "topics": [],
+      "start_date": "2026-08-03", "final_deadline": "2026-08-09"
+    }
+  },
+  {
+    "case_id": "contradictory_dates",
+    "expect_valid": false,
+    "goal": {
+      "goal_id": "eval-8", "description": "Study Python.",
+      "subjects": ["Python Programming"], "topics": [],
+      "start_date": "2026-08-09", "final_deadline": "2026-08-03"
+    }
+  }
+]

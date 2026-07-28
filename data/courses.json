@@ -1,0 +1,35 @@
+{
+  "courses": [
+    {
+      "name": "Python Programming",
+      "difficulty": "medium",
+      "topics": [
+        {"name": "Python fundamentals", "estimated_minutes": 120},
+        {"name": "Functions and modules", "estimated_minutes": 120},
+        {"name": "Object-oriented programming", "estimated_minutes": 150},
+        {"name": "Exceptions and testing", "estimated_minutes": 120},
+        {"name": "File handling", "estimated_minutes": 90}
+      ]
+    },
+    {
+      "name": "Database Systems",
+      "difficulty": "high",
+      "topics": [
+        {"name": "Relational model", "estimated_minutes": 120},
+        {"name": "SQL queries", "estimated_minutes": 180},
+        {"name": "Normalization", "estimated_minutes": 150},
+        {"name": "Transactions", "estimated_minutes": 120}
+      ]
+    },
+    {
+      "name": "Software Engineering",
+      "difficulty": "medium",
+      "topics": [
+        {"name": "Requirements engineering", "estimated_minutes": 120},
+        {"name": "Software design", "estimated_minutes": 150},
+        {"name": "Testing strategies", "estimated_minutes": 120},
+        {"name": "Agile development", "estimated_minutes": 90}
+      ]
+    }
+  ]
+}

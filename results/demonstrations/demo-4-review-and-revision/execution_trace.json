@@ -1,0 +1,101 @@
+[
+  {
+    "trace_id": "19a31628-0e52-450e-83f9-237331d44459",
+    "timestamp": "2026-07-27T19:08:38.337901+00:00",
+    "component": "input",
+    "action": "validate_and_interpret_goal",
+    "input_summary": "Goal review-revision-demo",
+    "output_summary": "1 subject(s), 2 explicit topic(s)",
+    "status": "success",
+    "duration_ms": 0.043,
+    "iteration": 0
+  },
+  {
+    "trace_id": "a4f1c8b6-c278-4090-9038-dd92423f9cf2",
+    "timestamp": "2026-07-27T19:08:38.338031+00:00",
+    "component": "tool",
+    "action": "load_course_data",
+    "input_summary": "Approved courses.json",
+    "output_summary": "Loaded 3 fictional courses",
+    "status": "success",
+    "duration_ms": 0.127,
+    "iteration": 0
+  },
+  {
+    "trace_id": "36fd7e2e-8ca2-4217-b7f1-909771bf6788",
+    "timestamp": "2026-07-27T19:08:38.338146+00:00",
+    "component": "tool",
+    "action": "load_availability_and_calculate_capacity",
+    "input_summary": "2026-08-03 to 2026-08-05",
+    "output_summary": "Calculated 330 available minutes",
+    "status": "success",
+    "duration_ms": 0.113,
+    "iteration": 0
+  },
+  {
+    "trace_id": "9a15e8a2-8d0e-409f-a7f2-80fb469d6c6e",
+    "timestamp": "2026-07-27T19:08:38.338160+00:00",
+    "component": "planner",
+    "action": "inject_defective_draft",
+    "input_summary": "Goal review-revision-demo; capacity 330 minutes",
+    "output_summary": "Initial draft contains 2 tasks and 180 planned minutes: D001 2026-08-03 120m Study Python fundamentals; D002 2026-08-03 60m Study Functions and modules",
+    "status": "success",
+    "duration_ms": 0.012,
+    "iteration": 0
+  },
+  {
+    "trace_id": "c59a812e-ee6d-496f-8d85-a32d5405906b",
+    "timestamp": "2026-07-27T19:08:38.338300+00:00",
+    "component": "reviewer",
+    "action": "review_plan",
+    "input_summary": "2 tasks",
+    "output_summary": "Plan failed with 2 error-level issue(s). Issues: DAILY_CAPACITY_EXCEEDED, MISSING_EXAM_REVIEW",
+    "status": "success",
+    "duration_ms": 0.057,
+    "iteration": 0
+  },
+  {
+    "trace_id": "baece044-52ad-4f2b-9f08-0bd43e60ec01",
+    "timestamp": "2026-07-27T19:08:38.338330+00:00",
+    "component": "revision",
+    "action": "revise_plan",
+    "input_summary": "Issues: DAILY_CAPACITY_EXCEEDED, MISSING_EXAM_REVIEW",
+    "output_summary": "Revised plan: applied deterministic corrections; 3 tasks, 240 minutes, revision_count=1: T001 2026-08-03 120m Study Python fundamentals; T002 2026-08-04 60m Study Functions and modules; T003 2026-08-05 60m Final revision and mock test",
+    "status": "success",
+    "duration_ms": 0.029,
+    "iteration": 1
+  },
+  {
+    "trace_id": "cb116e17-bde4-4ce6-afe8-f8efda5225f7",
+    "timestamp": "2026-07-27T19:08:38.338362+00:00",
+    "component": "reviewer",
+    "action": "review_plan",
+    "input_summary": "3 tasks",
+    "output_summary": "Plan passed all error-level checks. Issues: none",
+    "status": "success",
+    "duration_ms": 0.031,
+    "iteration": 1
+  },
+  {
+    "trace_id": "caac16ca-37ab-4034-9ff7-082656554194",
+    "timestamp": "2026-07-27T19:08:38.338367+00:00",
+    "component": "human_oversight",
+    "action": "approval",
+    "input_summary": "Plan summary presented or automation flag evaluated",
+    "output_summary": "Auto-approved for reproducible demonstration; not external human review",
+    "status": "success",
+    "duration_ms": 0.004,
+    "iteration": 0
+  },
+  {
+    "trace_id": "b1ba4e5c-8ea0-4702-86ea-2459e72cbe2e",
+    "timestamp": "2026-07-27T19:08:38.339726+00:00",
+    "component": "output",
+    "action": "save_result_bundle",
+    "input_summary": "Approved project results directory",
+    "output_summary": "Saved 4 result files",
+    "status": "success",
+    "duration_ms": 0.008,
+    "iteration": 0
+  }
+]

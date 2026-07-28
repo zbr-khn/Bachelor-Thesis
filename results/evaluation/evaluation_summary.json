@@ -1,0 +1,21 @@
+{
+  "evaluation_type": "Illustrative prototype evaluation; not a benchmark.",
+  "case_count": 8,
+  "valid_case_count": 7,
+  "invalid_inputs_correctly_rejected": 1,
+  "generalization_warning": "The small fictional case set does not support statistical or real-world generalization.",
+  "modes": {
+    "baseline": {
+      "reviewer_pass_rate": 0.7143,
+      "mean_validation_error_count": 0.5714,
+      "mean_topic_coverage_ratio": 1.0,
+      "mean_runtime_ms": 0.3406
+    },
+    "rule": {
+      "reviewer_pass_rate": 1.0,
+      "mean_validation_error_count": 0.0,
+      "mean_topic_coverage_ratio": 0.9048,
+      "mean_runtime_ms": 0.5371
+    }
+  }
+}

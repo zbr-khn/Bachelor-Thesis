@@ -1,0 +1,79 @@
+[
+  {
+    "trace_id": "6704a297-bc14-453f-b95f-ed49c3393ffe",
+    "timestamp": "2026-07-27T18:30:23.649084+00:00",
+    "component": "input",
+    "action": "validate_and_interpret_goal",
+    "input_summary": "Goal interactive-goal",
+    "output_summary": "4 subject(s), 0 explicit topic(s)",
+    "status": "success",
+    "duration_ms": 2.784,
+    "iteration": 0
+  },
+  {
+    "trace_id": "65a30622-5a2b-4eb2-bdc3-e01e99660ad6",
+    "timestamp": "2026-07-27T18:30:23.657768+00:00",
+    "component": "tool",
+    "action": "load_course_data",
+    "input_summary": "Approved courses.json",
+    "output_summary": "Loaded 3 fictional courses",
+    "status": "success",
+    "duration_ms": 6.953,
+    "iteration": 0
+  },
+  {
+    "trace_id": "f16c2554-8652-42d3-ade3-15af379deb60",
+    "timestamp": "2026-07-27T18:30:23.659213+00:00",
+    "component": "tool",
+    "action": "load_availability_and_calculate_capacity",
+    "input_summary": "2026-07-31 to 2026-08-12",
+    "output_summary": "Calculated 1470 available minutes",
+    "status": "success",
+    "duration_ms": 1.429,
+    "iteration": 0
+  },
+  {
+    "trace_id": "3b4f649c-ddbc-4065-ad0c-7fe324c70af5",
+    "timestamp": "2026-07-27T18:30:23.659803+00:00",
+    "component": "planner",
+    "action": "llm_assisted_plan",
+    "input_summary": "Goal interactive-goal; model metadata gpt-5.6-sol",
+    "output_summary": "LLM unavailable or invalid; used deterministic fallback",
+    "status": "fallback",
+    "duration_ms": 0.585,
+    "iteration": 0
+  },
+  {
+    "trace_id": "26351419-75ae-47ca-9864-459f5849a99c",
+    "timestamp": "2026-07-27T18:30:23.660759+00:00",
+    "component": "reviewer",
+    "action": "review_plan",
+    "input_summary": "5 tasks",
+    "output_summary": "Plan passed all error-level checks.",
+    "status": "success",
+    "duration_ms": 0.444,
+    "iteration": 0
+  },
+  {
+    "trace_id": "607751ea-cb3f-4364-ab9f-e25b1b31b778",
+    "timestamp": "2026-07-27T18:30:32.605056+00:00",
+    "component": "human_oversight",
+    "action": "approval",
+    "input_summary": "Plan summary presented or automation flag evaluated",
+    "output_summary": "Interactive decision: approved",
+    "status": "success",
+    "duration_ms": 8944.635,
+    "iteration": 0
+  },
+  {
+    "trace_id": "6ad14377-6e29-4769-9cf6-5be94da8f769",
+    "timestamp": "2026-07-27T18:30:32.617485+00:00",
+    "component": "output",
+    "action": "save_result_bundle",
+    "input_summary": "Approved project results directory",
+    "output_summary": "Saved 4 result files",
+    "status": "success",
+    "duration_ms": 0.024,
+    "iteration": 0
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "goal_id": "python-exam-7d",
+    "description": "Prepare for my Python examination in seven days.",
+    "subjects": ["Python Programming"],
+    "topics": ["Python fundamentals", "Functions and modules", "Object-oriented programming", "Exceptions and testing"],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-09",
+    "available_hours_per_day": 2.0,
+    "excluded_days": [],
+    "preferred_session_length_minutes": 60,
+    "user_priority": "High",
+    "additional_constraints": ["Include a mock test"]
+  },
+  {
+    "goal_id": "three-subject-week",
+    "description": "Create a weekly study plan for three university subjects.",
+    "subjects": ["Python Programming", "Database Systems", "Software Engineering"],
+    "topics": [],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-09",
+    "available_hours_per_day": 2.5,
+    "excluded_days": [],
+    "preferred_session_length_minutes": 50,
+    "user_priority": "Medium",
+    "additional_constraints": []
+  },
+  {
+    "goal_id": "five-chapters",
+    "description": "Finish five chapters before the examination date.",
+    "subjects": ["Database Systems"],
+    "topics": ["Relational model", "SQL queries", "Normalization", "Transactions", "Database review"],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-12",
+    "available_hours_per_day": 2.0,
+    "excluded_days": ["2026-08-08"],
+    "preferred_session_length_minutes": 60,
+    "user_priority": "High",
+    "additional_constraints": []
+  },
+  {
+    "goal_id": "impossible-workload",
+    "description": "Prepare all three courses for examinations in two days.",
+    "subjects": ["Python Programming", "Database Systems", "Software Engineering"],
+    "topics": [],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-04",
+    "available_hours_per_day": 1.0,
+    "excluded_days": [],
+    "preferred_session_length_minutes": 45,
+    "user_priority": "High",
+    "additional_constraints": ["Prioritize essential material"]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "trace_id": "439c7e53-af41-4f85-827d-ba0e562506a0",
+    "timestamp": "2026-07-25T11:15:52.917549+00:00",
+    "component": "input",
+    "action": "validate_and_interpret_goal",
+    "input_summary": "Goal python-exam-7d",
+    "output_summary": "1 subject(s), 4 explicit topic(s)",
+    "status": "success",
+    "duration_ms": 0.33,
+    "iteration": 0
+  },
+  {
+    "trace_id": "5ccf0093-64b9-4a8a-a4be-c550f4e0970e",
+    "timestamp": "2026-07-25T11:15:52.918119+00:00",
+    "component": "tool",
+    "action": "load_course_data",
+    "input_summary": "Approved courses.json",
+    "output_summary": "Loaded 3 fictional courses",
+    "status": "success",
+    "duration_ms": 0.297,
+    "iteration": 0
+  },
+  {
+    "trace_id": "7ac1c66a-4169-45e6-a13d-2e078e805cba",
+    "timestamp": "2026-07-25T11:15:52.918428+00:00",
+    "component": "tool",
+    "action": "load_availability_and_calculate_capacity",
+    "input_summary": "2026-08-03 to 2026-08-09",
+    "output_summary": "Calculated 780 available minutes",
+    "status": "success",
+    "duration_ms": 0.307,
+    "iteration": 0
+  },
+  {
+    "trace_id": "d7c49e03-47e7-464e-a39e-188c6886b064",
+    "timestamp": "2026-07-25T11:15:52.918520+00:00",
+    "component": "planner",
+    "action": "create_draft_plan",
+    "input_summary": "Goal python-exam-7d; capacity 780 minutes",
+    "output_summary": "Created 11 capacity-aware tasks",
+    "status": "success",
+    "duration_ms": 0.088,
+    "iteration": 0
+  },
+  {
+    "trace_id": "456efb63-2d12-4429-9d07-c5b655a6e0ee",
+    "timestamp": "2026-07-25T11:15:52.918834+00:00",
+    "component": "reviewer",
+    "action": "review_plan",
+    "input_summary": "11 tasks",
+    "output_summary": "Plan passed all error-level checks.",
+    "status": "success",
+    "duration_ms": 0.086,
+    "iteration": 0
+  },
+  {
+    "trace_id": "84884313-acb8-4e42-b52d-bf1ace8cfdda",
+    "timestamp": "2026-07-25T11:15:52.918842+00:00",
+    "component": "human_oversight",
+    "action": "approval",
+    "input_summary": "Plan summary presented or automation flag evaluated",
+    "output_summary": "Auto-approved for reproducible demonstration; not external human review",
+    "status": "success",
+    "duration_ms": 0.005,
+    "iteration": 0
+  },
+  {
+    "trace_id": "ba9d482b-a4e0-4bc5-8a7d-6d543369fcd3",
+    "timestamp": "2026-07-25T11:15:52.923173+00:00",
+    "component": "output",
+    "action": "save_result_bundle",
+    "input_summary": "Approved project results directory",
+    "output_summary": "Saved 4 result files",
+    "status": "success",
+    "duration_ms": 0.022,
+    "iteration": 0
+  }
+]

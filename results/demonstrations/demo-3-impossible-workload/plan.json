@@ -1,0 +1,95 @@
+{
+  "plan_id": "plan-impossible-workload",
+  "original_goal": {
+    "goal_id": "impossible-workload",
+    "description": "Prepare all three courses for examinations in two days.",
+    "subjects": [
+      "Python Programming",
+      "Database Systems",
+      "Software Engineering"
+    ],
+    "topics": [],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-04",
+    "available_hours_per_day": 1.0,
+    "excluded_days": [],
+    "preferred_session_length_minutes": 45,
+    "user_priority": "High",
+    "additional_constraints": [
+      "Prioritize essential material"
+    ],
+    "defaults_applied": []
+  },
+  "created_at": "2026-07-27T19:08:38.335219+00:00",
+  "mode": "rule",
+  "tasks": [
+    {
+      "task_id": "T001",
+      "title": "Study Python fundamentals (part 1)",
+      "description": "Focused study session covering Python fundamentals.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 45,
+      "scheduled_date": "2026-08-03",
+      "due_date": "2026-08-04",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T002",
+      "title": "Study Relational model (part 1)",
+      "description": "Focused study session covering Relational model.",
+      "subject": "Database Systems",
+      "priority": "High",
+      "estimated_minutes": 15,
+      "scheduled_date": "2026-08-03",
+      "due_date": "2026-08-04",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T003",
+      "title": "Study Requirements engineering (part 1)",
+      "description": "Focused study session covering Requirements engineering.",
+      "subject": "Software Engineering",
+      "priority": "High",
+      "estimated_minutes": 30,
+      "scheduled_date": "2026-08-04",
+      "due_date": "2026-08-04",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T004",
+      "title": "Final mock test and review",
+      "description": "Consolidate learning and identify remaining knowledge gaps.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 30,
+      "scheduled_date": "2026-08-04",
+      "due_date": "2026-08-04",
+      "dependencies": [
+        "T002",
+        "T003"
+      ],
+      "source": "rule-based planner",
+      "status": "planned"
+    }
+  ],
+  "total_estimated_minutes": 120,
+  "planning_notes": [
+    "Tasks are allocated chronologically within the lower of user and CSV availability.",
+    "Course effort estimates are fictional planning estimates, not guarantees."
+  ],
+  "review_status": "passed",
+  "revision_count": 0,
+  "approval_status": "auto_approved_for_demonstration",
+  "limitations": [
+    "Requested learning effort (1650 minutes) exceeds available capacity (120 minutes). The plan prioritizes a feasible subset; 1530 minutes remain unscheduled."
+  ],
+  "provider": "deterministic-rules",
+  "model": null
+}

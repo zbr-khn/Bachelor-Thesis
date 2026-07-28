@@ -1,0 +1,16 @@
+{
+  "review": {
+    "passed": true,
+    "issues": [],
+    "warnings": [],
+    "coverage_ratio": 1.0,
+    "capacity_violation_count": 0,
+    "deadline_violation_count": 0,
+    "summary": "Plan passed all error-level checks."
+  },
+  "revision_count": 1,
+  "approval_status": "auto_approved_for_demonstration",
+  "mode": "rule",
+  "provider": "deterministic-rules",
+  "model": null
+}

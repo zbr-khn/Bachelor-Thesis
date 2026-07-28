@@ -1,0 +1,187 @@
+{
+  "plan_id": "plan-python-exam-7d",
+  "original_goal": {
+    "goal_id": "python-exam-7d",
+    "description": "Prepare for my Python examination in seven days.",
+    "subjects": [
+      "Python Programming"
+    ],
+    "topics": [
+      "Python fundamentals",
+      "Functions and modules",
+      "Object-oriented programming",
+      "Exceptions and testing"
+    ],
+    "start_date": "2026-08-03",
+    "final_deadline": "2026-08-09",
+    "available_hours_per_day": 2.0,
+    "excluded_days": [],
+    "preferred_session_length_minutes": 60,
+    "user_priority": "High",
+    "additional_constraints": [
+      "Include a mock test"
+    ],
+    "defaults_applied": []
+  },
+  "created_at": "2026-07-25T11:15:24.701917+00:00",
+  "mode": "rule",
+  "tasks": [
+    {
+      "task_id": "T001",
+      "title": "Study Python fundamentals (part 1)",
+      "description": "Focused study session covering Python fundamentals.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-03",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T002",
+      "title": "Study Functions and modules (part 1)",
+      "description": "Focused study session covering Functions and modules.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-03",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T003",
+      "title": "Study Object-oriented programming (part 1)",
+      "description": "Focused study session covering Object-oriented programming.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-04",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T004",
+      "title": "Study Exceptions and testing (part 1)",
+      "description": "Focused study session covering Exceptions and testing.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-04",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T005",
+      "title": "Study Python fundamentals (part 2)",
+      "description": "Focused study session covering Python fundamentals.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-05",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T006",
+      "title": "Study Functions and modules (part 2)",
+      "description": "Focused study session covering Functions and modules.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 30,
+      "scheduled_date": "2026-08-05",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T007",
+      "title": "Study Object-oriented programming (part 2)",
+      "description": "Focused study session covering Object-oriented programming.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-06",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T008",
+      "title": "Study Exceptions and testing (part 2)",
+      "description": "Focused study session covering Exceptions and testing.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-06",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T009",
+      "title": "Study Functions and modules (part 3)",
+      "description": "Focused study session covering Functions and modules.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 30,
+      "scheduled_date": "2026-08-07",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T010",
+      "title": "Study Object-oriented programming (part 3)",
+      "description": "Focused study session covering Object-oriented programming.",
+      "subject": "Python Programming",
+      "priority": "Medium",
+      "estimated_minutes": 30,
+      "scheduled_date": "2026-08-07",
+      "due_date": "2026-08-09",
+      "dependencies": [],
+      "source": "rule-based planner",
+      "status": "planned"
+    },
+    {
+      "task_id": "T011",
+      "title": "Final mock test and review",
+      "description": "Consolidate learning and identify remaining knowledge gaps.",
+      "subject": "Python Programming",
+      "priority": "High",
+      "estimated_minutes": 60,
+      "scheduled_date": "2026-08-09",
+      "due_date": "2026-08-09",
+      "dependencies": [
+        "T009",
+        "T010"
+      ],
+      "source": "rule-based planner",
+      "status": "planned"
+    }
+  ],
+  "total_estimated_minutes": 570,
+  "planning_notes": [
+    "Tasks are allocated chronologically within the lower of user and CSV availability.",
+    "Course effort estimates are fictional planning estimates, not guarantees."
+  ],
+  "review_status": "passed",
+  "revision_count": 0,
+  "approval_status": "auto_approved_for_demonstration",
+  "limitations": [],
+  "provider": "deterministic-rules",
+  "model": null
+}

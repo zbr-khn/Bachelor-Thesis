@@ -1,0 +1,79 @@
+[
+  {
+    "trace_id": "998c0620-3cc8-45a0-9a87-b5d8c07890a5",
+    "timestamp": "2026-07-27T19:08:38.334878+00:00",
+    "component": "input",
+    "action": "validate_and_interpret_goal",
+    "input_summary": "Goal impossible-workload",
+    "output_summary": "3 subject(s), 0 explicit topic(s)",
+    "status": "success",
+    "duration_ms": 0.029,
+    "iteration": 0
+  },
+  {
+    "trace_id": "9f0f6ebe-86ab-4120-89d0-7a74abb5562a",
+    "timestamp": "2026-07-27T19:08:38.335013+00:00",
+    "component": "tool",
+    "action": "load_course_data",
+    "input_summary": "Approved courses.json",
+    "output_summary": "Loaded 3 fictional courses",
+    "status": "success",
+    "duration_ms": 0.134,
+    "iteration": 0
+  },
+  {
+    "trace_id": "3c55f0a4-0a52-4680-a728-a2c7aba63617",
+    "timestamp": "2026-07-27T19:08:38.335187+00:00",
+    "component": "tool",
+    "action": "load_availability_and_calculate_capacity",
+    "input_summary": "2026-08-03 to 2026-08-04",
+    "output_summary": "Calculated 120 available minutes",
+    "status": "success",
+    "duration_ms": 0.173,
+    "iteration": 0
+  },
+  {
+    "trace_id": "39ec8c10-b52b-4f6a-97f2-7b8f264c5627",
+    "timestamp": "2026-07-27T19:08:38.335225+00:00",
+    "component": "planner",
+    "action": "create_draft_plan",
+    "input_summary": "Goal impossible-workload; capacity 120 minutes",
+    "output_summary": "Created 4 capacity-aware tasks",
+    "status": "success",
+    "duration_ms": 0.036,
+    "iteration": 0
+  },
+  {
+    "trace_id": "bcd23407-2f60-4dd7-8623-b7e204ac7eff",
+    "timestamp": "2026-07-27T19:08:38.335367+00:00",
+    "component": "reviewer",
+    "action": "review_plan",
+    "input_summary": "4 tasks",
+    "output_summary": "Plan passed all error-level checks. Issues: none",
+    "status": "success",
+    "duration_ms": 0.036,
+    "iteration": 0
+  },
+  {
+    "trace_id": "4eafdf99-21a1-4a2d-a914-35f40e985746",
+    "timestamp": "2026-07-27T19:08:38.335372+00:00",
+    "component": "human_oversight",
+    "action": "approval",
+    "input_summary": "Plan summary presented or automation flag evaluated",
+    "output_summary": "Auto-approved for reproducible demonstration; not external human review",
+    "status": "success",
+    "duration_ms": 0.004,
+    "iteration": 0
+  },
+  {
+    "trace_id": "c2db90fe-ed7b-4e49-a82d-6fd3c6ea3272",
+    "timestamp": "2026-07-27T19:08:38.337434+00:00",
+    "component": "output",
+    "action": "save_result_bundle",
+    "input_summary": "Approved project results directory",
+    "output_summary": "Saved 4 result files",
+    "status": "success",
+    "duration_ms": 0.011,
+    "iteration": 0
+  }
+]
